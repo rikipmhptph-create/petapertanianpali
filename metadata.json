@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Peta Bidang Pertanian & Cetak Sawah",
+  "description": "Dashboard Sistem Informasi Geografis (SIG) bidang tanah pertanian dan lokasi cetak sawah terintegrasi dengan hasil export QGIS qgis2web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
